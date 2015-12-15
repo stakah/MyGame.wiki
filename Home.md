@@ -1,4 +1,4 @@
-<a href="top-ref"/>
+[top-ref]: https://github.com
 # Teste de Wiki do GitHub
 Welcome to the MyGame wiki!
 
@@ -27,11 +27,11 @@ Paragrafo paragrafo paragrafo.
 + Bulleted list item 5  
     continued line for item 5.
 
-
+``` shell
      \#!/bin/sh  
      \# Code block  
      cat read.md > readme.md
-
+```
 ---
 
 Inline link: [GitHub](https://github.com)  
