@@ -28,8 +28,8 @@ Paragrafo paragrafo paragrafo.
     continued line for item 5.
 
 ``` shell
-     \#!/bin/sh  
-     \# Code block  
+     #!/bin/sh  
+     # Code block  
      cat read.md > readme.md
 ```
 ---
