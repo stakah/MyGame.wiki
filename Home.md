@@ -1,4 +1,4 @@
-[top-ref]: https://github.com
+[top-ref]: http://wiki.cronospaas.com
 # Teste de Wiki do GitHub
 Welcome to the MyGame wiki!
 
@@ -49,4 +49,3 @@ Image: ![My unicorn](https://github.com/unicorn.png)
 Automatic link: <https://github.com>
 
 Escaping special md character with "\\".
-
