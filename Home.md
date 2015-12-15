@@ -35,7 +35,7 @@ Paragrafo paragrafo paragrafo.
 ---
 
 Inline link: [GitHub](https://github.com)  
-Reference link: [[Go to Top|top-ref]]
+Reference link: [Go to Top][top-ref]
 
 *Italics* text & **bold** text.  
 _Italics_ text & __bold__ text.
